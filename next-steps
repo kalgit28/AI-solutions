@@ -1,0 +1,45 @@
+# Next Steps: Private AI Ops Field Kit
+
+Repo: `kalgit28/ai-solutions`
+Live site (after step 2): `https://kalgit28.github.io/ai-solutions/`
+
+## 1. Merge the build branch
+1. Open the repo on GitHub (phone browser or GitHub app).
+2. Tap **Pull requests** and open the `ai-ops-build` pull request.
+3. Tap **Merge pull request**, then **Confirm merge**.
+   (If there is no pull request, tap **Compare & pull request** on the yellow banner first.)
+
+## 2. Turn on GitHub Pages
+1. In the repo, tap **Settings** (on mobile use "Desktop site" in the browser menu if Settings is hidden).
+2. Tap **Pages** in the left menu.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Set **Branch** to `main` and folder to `/ (root)`. Tap **Save**.
+5. Wait 1 to 2 minutes, then refresh. The live URL appears at the top of the Pages screen.
+
+## 3. Test the live links
+Open each on your phone and check it works:
+- Launcher: `https://kalgit28.github.io/ai-solutions/`
+- Executive Demo: `https://kalgit28.github.io/ai-solutions/command-center.html`
+- Pitch Hub: `https://kalgit28.github.io/ai-solutions/pitch-hub.html`
+
+Checklist:
+- [ ] All 4 demo tabs switch and the firm switcher changes the KPIs
+- [ ] A preset question in "Ask Your Private Company Data" types out an answer
+- [ ] Quiz gives a score, ROI calculator updates when you edit numbers
+- [ ] BYOK / On-Prem toggle changes the diagram and costs
+- [ ] "Copy Proposal" and every Pitch Hub "Copy" button shows a "Copied" toast
+- [ ] Add the Pitch Hub to your home screen (Share, then "Add to Home Screen")
+
+## 4. Daily workflow from your phone (about 90 minutes)
+1. **Morning (15 min): Build the list.** Open Pitch Hub, section 1. Run the Sales Navigator string and Google Maps queries. Pick 20 companies that match the filters (no CTO, $10M-$30M, owner-led).
+2. **Personalize the Trojan Horse (20 min).** For your top 3, record a 2-minute Loom using the Loom script while showing the Executive Demo with the closest sample firm. Say their company name in the first 10 seconds.
+3. **Send (30 min).** Copy and send: 20 LinkedIn connection notes, 20 cold emails, and texts to anyone you met in person. Paste the Loom or demo link as [Demo Link]. Tap the tracker counters as you go.
+4. **Follow up (10 min).** Send follow-up 1 to anyone 3 days out, breakup to anyone 7 days out.
+5. **Calls (as booked).** Run the 30-minute STE call script. Close to the $15,000 AI Assessment + Workshop (fall back to the $2,500 Audit Pilot for small teams). Use Tab 4 to build and copy the proposal live on the call.
+6. **Deliver.** After Phase 1, move to the Fractional Chief AI Officer retainer ($7,500 to $25,000/mo). Run the 60-minute staff workshop agenda in week 1 of every retainer.
+7. **End of day (5 min).** Check the tracker against goals: 20 DMs, 20 emails, 10 calls, 2 demos booked. Reset for tomorrow.
+
+## 5. Before you pitch for real
+- Replace "Private AI Ops" with your brand name in all three HTML files.
+- Sample firms and numbers are illustrative. Say so on calls.
+- Confirm your actual BYOK provider terms (zero data retention settings) before promising them to a client.
